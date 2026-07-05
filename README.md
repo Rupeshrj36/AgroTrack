@@ -5,15 +5,6 @@ investments and revenue, visualize profit/loss trends, and get data-driven
 crop recommendations — with an admin approval workflow for account verification.
 
 ---
-
-
-**Verification note:** MongoDB isn't installable in the sandbox this was
-built in, so a full live run wasn't possible here. What *was* verified:
-the whole backend module tree loads without error (`node --check` +
-`require()` on every file), and `npm run build` for the frontend completes
-cleanly with zero errors. Please still do a quick local smoke test after
-unzipping, per the setup steps below.
-
 ---
 
 ## 1. Tech Stack
