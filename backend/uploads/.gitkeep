@@ -1,0 +1,3 @@
+This folder stores uploaded farmer verification documents (land proof, ID proof).
+It must exist for Multer to write files into - this placeholder keeps the
+otherwise-empty folder present in git/zip archives.
